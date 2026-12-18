@@ -1,0 +1,23 @@
+# Ambiente e segredos
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+
+# Python / Backend / Data
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
